@@ -22,3 +22,12 @@ Kirsika – dokumentatsioon ja projekti kirjeldus.
 Sihtgrupp 
 
 Peamine sihtgrupp on üliõpilased ja noored täiskasvanud, kes soovivad valmistada maitsvat, odavat ja toitvat toitu ilma liigse ajakuluta. Leht sobib ka algajatele kokkadele, sest retseptid on selgelt juhendatud ja samm-sammult esitatud.
+
+Rühmas töötamise kokkulepped ja käitumine
+Iga tiimiliige:
+
+- Osaleb aktiivselt rühma aruteludes.
+- Aitab kui kellelgi on vaja abi või ei ole piisavalt aega. Annab ette teada, kui tähtaeg ei sobi.
+- Kuulab ja väljendab erivarvamusi ausalt ja viisakalt.
+- On kursis tehtud tööde ja tähtaegadega. Aktiivselt kasutab Notioni, teab, kuidas seda kasutada ja täidab seda ise kui oma töö on tehtud.
+- Hoiab rühmas head meeleolu ja selgitab oma mõtteid arusaadavalt.

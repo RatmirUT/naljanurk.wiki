@@ -29,6 +29,7 @@ Projekt kasutab HTML-i, CSS-i ja JavaScripti ning avaldatakse kodu.ut.ee (http:
 Kõik failid ja tööprotsess hallatakse GitHubis ning ülesanded on planeeritud Notioni keskkonnas.
 
 **Marina – Projektijuht, kujundaja ja sisuautor**
+
 Põhiülesanded ja vastutusvaldkonnad:
 
 - Projekti üldine juhtimine ja korraldamine:
@@ -40,7 +41,7 @@ Põhiülesanded ja vastutusvaldkonnad:
 - Sisu loomine ja toimetamine:
     - retseptide ja säästunippide valik
 
-**Ratmir – Arendaja (tehniline teostus)**
+**Ratmir – Arendaja (tehniline teostus)** 
 Põhiülesanded ja vastutusvaldkonnad:
 
 - Projekti tehniline struktuur ja ülesehitus:

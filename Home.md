@@ -7,7 +7,7 @@ Veebilehe "NäljaNurk" eesmärk on pakkuda tudengitele lihtsat ja taskukohast v�
 - Säästunipid – soovitused, kuidas toidupoes ja köögis nutikalt säästa. 
 
 Veebileht koondab taskukohaseid retsepte, mis on jaotatud kolme põhikategooriasse:
-kiired / odavad retseptid – lihtsad ja eelarvesõbralikud toidud, mis kasutavad odavaid ja kergesti kättesaadavaid koostisosi. Tervislikud ja sportlikud retseptid – sobivad aktiivse eluviisiga tudengitele, kes soovivad toitumises tasakaalu ja energiat. Vegan / taimetoitlaste retseptid – loomsetest toodetest vabad road, mis sobivad nii veganitele kui ka neile, kes soovivad oma menüüsse rohkem taimseid valikuid lisada.
+kiired / odavad retseptid – lihtsad ja eelarvesõbralikud toidud, mis kasutavad odavaid ja kergesti kättesaadavaid koostisosasid. Tervislikud ja sportlikud retseptid – sobivad aktiivse eluviisiga tudengitele, kes soovivad toitumises tasakaalu ja energiat. Vegan / taimetoitlaste retseptid – loomsetest toodetest vabad road, mis sobivad nii veganitele kui ka neile, kes soovivad oma menüüsse rohkem taimseid valikuid lisada.
 
 **Säästunipid**
 

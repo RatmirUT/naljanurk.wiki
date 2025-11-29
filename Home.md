@@ -42,6 +42,7 @@ Põhiülesanded ja vastutusvaldkonnad:
     - retseptide ja säästunippide valik
 
 **Ratmir – Arendaja (tehniline teostus)** 
+
 Põhiülesanded ja vastutusvaldkonnad:
 
 - Projekti tehniline struktuur ja ülesehitus:
@@ -55,6 +56,7 @@ Põhiülesanded ja vastutusvaldkonnad:
     - deploy kodu.ut.ee lehele ja lõppversiooni kontroll
 
 **Kirsika – Dokumentatsioon ja kommunikatsioon**
+
 Põhiülesanded ja vastutusvaldkonnad:
 
 - Projekti ja dokumentatsiooni haldamine (Wiki + GitHub):

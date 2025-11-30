@@ -24,7 +24,7 @@ See jaotis muudab veebilehe veelgi väärtuslikumaks tudengitele, kes soovivad o
 
 Peamine sihtgrupp on üliõpilased ja noored täiskasvanud, kes soovivad valmistada maitsvat, odavat ja toitvat toitu ilma liigse ajakuluta. Leht sobib ka algajatele kokkadele, sest retseptid on selgelt juhendatud ja samm-sammult esitatud.
 
-Projekt kasutab HTML-i, CSS-i ja JavaScripti ning avaldatakse kodu.ut.ee (http://kodu.ut.ee/) lehel.
+Projekt kasutab HTML-i, CSS-i ja JavaScripti ning avaldatakse http://kodu.ut.ee/ lehel.
 
 Kõik failid ja tööprotsess hallatakse GitHubis ning ülesanded on planeeritud Notioni keskkonnas.
 
@@ -75,6 +75,7 @@ Põhiülesanded ja vastutusvaldkonnad:
 - Kõik aitavad üksteist oma ülesannetega, kui selleks on vajadus
 
 **Rühmas töötamise kokkulepped ja käitumine**
+
 Iga tiimiliige:
 
 - Osaleb aktiivselt rühma aruteludes.
